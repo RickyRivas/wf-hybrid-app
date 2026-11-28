@@ -1,0 +1,1 @@
+import"../chunks/D-Pf_BR3.js";import{T as e,c as t,h as n,p as r,x as i}from"../chunks/CPuIQQsr.js";var a=n(`<h1>Designer Extension</h1>`);function o(n){var o=a();t(`1uha8ag`,t=>{i(()=>{e.title=`Designer Extension`})}),r(n,o)}export{o as component};

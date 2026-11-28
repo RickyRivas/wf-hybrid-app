@@ -1,0 +1,5 @@
+{
+    "name": "WF Hybrid App",
+    "apiVersion": "2",
+    "publicDir": "dist"
+}
